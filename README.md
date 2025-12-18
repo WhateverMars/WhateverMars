@@ -1,5 +1,4 @@
-## Hi there 👋
-
+![Levls Badge](https://app.levls.dev/api/v1/solo/badge?token=Z0FBQUFBQnBSQlMxaTZZSGlwT3NQRzMyQndlTUhMWEtqb25EREQxOVotQlN2UXdZT0lBUUtqZS00UWZMcHRJei1DVFlwVWFlVWNvN2xOZG5zS1ZaOThDTlZjR2Z1ZE81ZVE9PQ==)
 <!--
 **WhateverMars/WhateverMars** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
